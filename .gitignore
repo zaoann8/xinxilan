@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 输出目录（含真实证件数据）
+output/
+
+# 环境变量
+.env
